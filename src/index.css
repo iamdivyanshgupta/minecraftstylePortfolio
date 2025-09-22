@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.image-pixelated {
+  image-rendering: pixelated;
+}
+
+.pixel-border {
+  box-shadow: 
+    4px 4px 0 0 #333,
+    -4px -4px 0 0 #333,
+    4px -4px 0 0 #333,
+    -4px 4px 0 0 #333,
+    8px 0 0 0 #333,
+    -8px 0 0 0 #333,
+    0 8px 0 0 #333,
+    0 -8px 0 0 #333;
+}
+
+.text-shadow {
+  text-shadow: 2px 2px #000;
+}
